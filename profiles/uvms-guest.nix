@@ -33,10 +33,8 @@ in
       ];
     })
     {
-
       boot.kernelParams = [ "zswap.enabled=1" ];
       zramSwap.enable = false;
-
     }
   ];
 }
