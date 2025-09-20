@@ -1,0 +1,24 @@
+{
+  "pins": {
+    "microvm.nix": {
+      "type": "Git",
+      "repository": {
+        "type": "GitHub",
+        "owner": "Astro",
+        "repo": "microvm.nix"
+      },
+      "branch": "main",
+      "submodules": false,
+      "revision": "b9206e245c07c0782beff58e1e94bb48b2531d15",
+      "url": "https://github.com/Astro/microvm.nix/archive/b9206e245c07c0782beff58e1e94bb48b2531d15.tar.gz",
+      "hash": "1irq92zg0007pg8biz048l80igb8z27q0fal6xwa3gzsm2lvz623"
+    },
+    "nixpkgs": {
+      "type": "Channel",
+      "name": "nixpkgs-unstable",
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-25.11pre863969.12bd230118a1/nixexprs.tar.xz",
+      "hash": "1fiw9y33vkawgv0rjp4v75l0sc5wdxrqxb7ya2aqf6jk84agigzj"
+    }
+  },
+  "version": 5
+}
